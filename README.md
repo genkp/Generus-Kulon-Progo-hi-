@@ -11,12 +11,12 @@ buat sharing seputar amsol dan coding (vibe), langsung hubungi kami di instagram
 
 ## 🔗 Project
 ### Gentris - Sistem Database Generus
-[![Static Badge](https://img.shields.io/badge/gentris.vercel.app-project-orange)](https://twitter.com/)
+[![Static Badge](https://img.shields.io/badge/gentris.vercel.app-project-orange)](https://gentris.vercel.app/)
 
 Full manajemen data generus ditingkat DPD, beserta statistik dan database. Presensi, menambah, dan update data mandiri generus. Manajemen admin 4 tingkat. Sistem presensi event dengan statistik. Sistem leaderboard admin dengan apresiasi poin keaktifan tiap semester. Dan segala fitur lainnya..
 
 ### Genside - Generus Side Story
-[![Static Badge](https://img.shields.io/badge/genside.vercel.app-project-yellow)](https://twitter.com/)
+[![Static Badge](https://img.shields.io/badge/genside.vercel.app-project-yellow)](https://genside.vercel.app/)
 
 Acara interaktif berbasis talkshow dengan pertanyaan realtime dari generus, dengan fitur upvote sehingga tau mana pembahasan yang menarik untuk para generus. Beserta sistem moderator, untuk memilah memilih serta manajemen lebih lanjut.
 ###  
